@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: My First Plugin
- * Plugin URI: https://github.com/yourusername/my-first-plugin
+ * Plugin URI: https://github.com/anujy8511-cell/my-first-plugin
  * Description: A simple example plugin that adds a shortcode [mfp_hello] to display a hello message.
  * Version: 1.0.0
- * Author: Your Name
- * Author URI: https://github.com/yourusername
+ * Author: Anuj
+ * Author URI: https://github.com/anujy8511-cell
  * License: GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: my-first-plugin
